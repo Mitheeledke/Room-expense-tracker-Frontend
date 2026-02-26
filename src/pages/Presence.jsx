@@ -13,7 +13,7 @@ export default function Presence(){
             const data = await apiGet(`/presence?date=${today}`);
             setPresences(data);
         }catch(error){
-            console.error("Error fetching presences: ", error);
+            console.error("Error fetching Absences: ", error);
         }
     };
 
@@ -23,7 +23,7 @@ export default function Presence(){
 
     return (
         <div>
-            <h2>Presence Page</h2>
+            <h2>Absence Page</h2>
             <PresenceForm refreshPresence={fetchPresences} />
             <PresenceTable Presences = {presences} />
         </div>

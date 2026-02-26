@@ -26,15 +26,7 @@ export default function PresenceForm({ refreshPresence}){
     };
     return (
         <form onSubmit={handleSubmit}>
-            <h3>Mark Presence</h3>
-
-            <input 
-                type = "number"
-                placeholder="User Id"
-                value={userId}
-                onChange={(e) => setUserId(e.target.value)}
-                required
-            />
+            <h3>Mark Absence your Absence From to To</h3>
 
             <input
                 type = "date"
